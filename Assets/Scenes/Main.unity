@@ -4201,7 +4201,7 @@ MonoBehaviour:
   - {fileID: 2800000, guid: 0d99601cd87cce142993a2cb5d663f6b, type: 3}
   - {fileID: 2800000, guid: 880874e8531787a47a480f3c9fd36f60, type: 3}
   randomizeRotation: 1
-  decalSpawnTransform: {fileID: 2599231403977497777}
+  decalSpawnTransform: {fileID: 629641948772409449}
   strongHitCooldown: 0.35
 --- !u!54 &3317511060472807780
 Rigidbody:
